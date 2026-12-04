@@ -1,0 +1,13 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="YouTube" tvg-logo="https://cdn.simpleicons.org/youtube/FF0000" group-title="Apps",YouTube
+https://www.youtube.com/
+#EXTINF:-1 tvg-name="YouTube Music" tvg-logo="https://cdn.simpleicons.org/youtubemusic/FF0000" group-title="Apps",YouTube Music
+https://music.youtube.com/
+#EXTINF:-1 tvg-name="Netflix" tvg-logo="https://cdn.simpleicons.org/netflix/E50914" group-title="Apps",Netflix
+https://www.netflix.com/
+#EXTINF:-1 tvg-name="TikTok" tvg-logo="https://cdn.simpleicons.org/tiktok/000000" group-title="Apps",TikTok
+https://www.tiktok.com/
+#EXTINF:-1 tvg-name="Disney+" tvg-logo="https://cdn.simpleicons.org/disneyplus/113CCF" group-title="Apps",Disney+
+https://www.disneyplus.com/
+#EXTINF:-1 tvg-name="Spotify" tvg-logo="https://cdn.simpleicons.org/spotify/1DB954" group-title="Apps",Spotify
+https://open.spotify.com/
